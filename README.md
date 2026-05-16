@@ -46,4 +46,4 @@ npm run dev
 
 ## Author
 
-Supriya DB
+Varsha VK
